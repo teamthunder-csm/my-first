@@ -1,0 +1,10 @@
+Flask
+flask-cors
+gunicorn
+Pillow
+opencv-python-headless
+numpy
+librosa
+soundfile
+onnxruntime
+huggingface_hub
